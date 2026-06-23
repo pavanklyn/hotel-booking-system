@@ -1,0 +1,7 @@
+[
+    {"id": 1, "guest_name": "Rahul Sharma",  "phone": "9876543210", "room_no": 101, "check_in": "01-05-2026", "check_out": "03-05-2026", "nights": 2, "total": 3000.0,  "status": "Confirmed"},
+    {"id": 2, "guest_name": "Priya Singh",   "phone": "9876543211", "room_no": 203, "check_in": "01-05-2026", "check_out": "04-05-2026", "nights": 3, "total": 7500.0,  "status": "Confirmed"},
+    {"id": 3, "guest_name": "Amit Kumar",    "phone": "9876543212", "room_no": 305, "check_in": "02-05-2026", "check_out": "05-05-2026", "nights": 3, "total": 15000.0, "status": "Checked-in"},
+    {"id": 4, "guest_name": "Neha Patel",    "phone": "9876543213", "room_no": 102, "check_in": "02-05-2026", "check_out": "03-05-2026", "nights": 1, "total": 1500.0,  "status": "Confirmed"},
+    {"id": 5, "guest_name": "Vivek Yadav",   "phone": "9876543214", "room_no": 204, "check_in": "03-05-2026", "check_out": "06-05-2026", "nights": 3, "total": 7500.0,  "status": "Confirmed"}
+]

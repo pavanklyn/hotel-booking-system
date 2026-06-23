@@ -1,0 +1,7 @@
+[
+    {"id": 1, "name": "Rahul Sharma", "phone": "9876543210", "bookings": [1]},
+    {"id": 2, "name": "Priya Singh",  "phone": "9876543211", "bookings": [2]},
+    {"id": 3, "name": "Amit Kumar",   "phone": "9876543212", "bookings": [3]},
+    {"id": 4, "name": "Neha Patel",   "phone": "9876543213", "bookings": [4]},
+    {"id": 5, "name": "Vivek Yadav",  "phone": "9876543214", "bookings": [5]}
+]
